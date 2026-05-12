@@ -119,7 +119,6 @@ func (ipp *ippool) reconfig(ipset *netipx.IPSet) *ippool {
 		// even if the definition of which addresses are in the pool has changed
 		// we don't want to lose track of which addresses are currently in use
 		newPool.inUse = ipp.inUse
-		return newPool
 	}
 	return newPool
 }
